@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Furkan Öner - Kişisel portfolyo ve CV sitesi">
+  <title>Furkan Öner | Portfolyo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">FO<span class="logo-dot">.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">Hakkımda</a></li>
+          <li><a href="#skills">Yetenekler</a></li>
+          <li><a href="#projects">Projeler</a></li>
+          <li><a href="#experience">Deneyim</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Tema değiştir">🌙</button>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-jet" id="hero-jet" aria-hidden="true">
+        <svg viewBox="0 0 430 240" fill="currentColor">
+          <path d="M400 122 C 372 112, 344 108, 314 108 L 296 100 C 284 82, 266 82, 254 100 L 239 108 L 156 108 C 136 108, 116 92, 111 60 L 102 60 C 98 92, 84 108, 64 108 L 30 118 C 24 121, 28 127, 34 128 L 96 131 C 74 150, 60 168, 65 170 L 194 149 C 264 143, 326 139, 366 135 C 386 133, 396 129, 400 122 Z"/>
+          <path d="M262 102 C 254 90, 244 90, 236 102 L 230 106 C 238 100, 250 100, 258 106 Z" opacity="0.4"/>
+        </svg>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting">Merhaba, ben</p>
+          <h1>Furkan Öner</h1>
+          <h2 class="typed" id="typed-text"></h2>
+          <p class="hero-desc">
+            Kayseri Merkez MTAL Uçak Bakım Bölümü öğrencisiyim. Teknolojiye,
+            tasarıma ve yapay zekaya tutkuyla bağlı biriyim; her zaman yeni şeyler
+            öğrenmeyi ve üretmeyi seviyorum.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">İletişime Geç</a>
+            <a href="#projects" class="btn btn-outline">Projelerimi Gör</a>
+          </div>
+        </div>
+        <div class="hero-avatar" aria-hidden="true">
+          <div class="avatar-circle">FO</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <span class="section-kicker">MİSYON 01</span>
+        <h2 class="section-title">Hakkımda</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Kimim?</h3>
+            <p>
+              15 yaşındayım. İlkokulu Besime Özderici İlkokulunda, ortaokulu EÖRB
+              Ortaokulunda tamamladım ve 8. sınıftan Mektebim Kolejinden mezun oldum.
+              Şu anda Kayseri Merkez MTAL Uçak Bakım Bölümünde öğrenimime devam ediyorum.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Ne Yapıyorum?</h3>
+            <p>
+              Uçak bakımı alanında eğitim alıyorum. Boş zamanlarımda 3D tasarım
+              yapıyor, yazılım öğreniyor ve yapay zeka araçlarını kullanarak
+              projeler geliştiriyorum.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Hobilerim</h3>
+            <p>
+              Saz çalmayı çok seviyorum; futbol ve voleybol oynayarak spor yapıyorum.
+              Teknoloji ve tasarım alanlarında yeni şeyler denemek beni mutlu ediyor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <span class="section-kicker">MİSYON 02</span>
+        <h2 class="section-title">Yetenekler</h2>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <span class="section-kicker">MİSYON 03</span>
+        <h2 class="section-title">Projeler</h2>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <span class="section-kicker">MİSYON 04</span>
+        <h2 class="section-title">Deneyim</h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <span class="section-kicker">MİSYON 05</span>
+        <h2 class="section-title">İletişim</h2>
+        <p class="contact-intro">
+          Birlikte çalışmak veya sadece merhaba demek ister misiniz?
+          Aşağıdaki formu doldurun; mesajınız doğrudan bana e-posta olarak ulaşacak.
+          Ya da isterseniz bana doğrudan yazın:
+        </p>
+        <a class="contact-email" href="mailto:onerfurkan3838@gmail.com">✈ onerfurkan3838@gmail.com</a>
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Ad Soyad</label>
+              <input type="text" id="name" name="name" required placeholder="Adınız Soyadınız">
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" required placeholder="ornek@mail.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Mesajınız..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Gönder</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Furkan Öner. Tüm hakları saklıdır.</p>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener">X / Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cursor-jet" aria-hidden="true">
+    <svg viewBox="0 0 430 240" fill="currentColor">
+      <path d="M400 122 C 372 112, 344 108, 314 108 L 296 100 C 284 82, 266 82, 254 100 L 239 108 L 156 108 C 136 108, 116 92, 111 60 L 102 60 C 98 92, 84 108, 64 108 L 30 118 C 24 121, 28 127, 34 128 L 96 131 C 74 150, 60 168, 65 170 L 194 149 C 264 143, 326 139, 366 135 C 386 133, 396 129, 400 122 Z"/>
+    </svg>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
